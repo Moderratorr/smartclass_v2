@@ -1,0 +1,8 @@
+# Віртуальні середовища — не заливати на GitHub
+.venv/
+venv/
+
+# Секрети та локальні дані
+.env
+*.db
+.last_monthly_report.json
